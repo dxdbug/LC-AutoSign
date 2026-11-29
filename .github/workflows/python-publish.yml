@@ -2,7 +2,7 @@ name: JLC Auto Sign
 
 on:
   schedule:
-     - cron: '0 0,4,7 * * *'  # UTC时间，对应北京时间 08:00、12:00、15:00
+     - cron: '0 2,8 * * *'  # UTC时间，对应北京时间 08:00、12:00、15:00
   workflow_dispatch:
 
 jobs:
