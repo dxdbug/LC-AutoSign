@@ -2,7 +2,7 @@ name: LCSC Auto Sign
 
 on:
   schedule:
-    - cron: '0 1,7 * * *'
+    - cron: '0 2,8 * * *'
   workflow_dispatch:
 
 jobs:
