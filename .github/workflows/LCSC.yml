@@ -22,7 +22,6 @@ jobs:
           exit 1
         else
           echo "✅ 当前时间合规，允许签到"
-
         fi
 
     - name: Install Python dependencies
@@ -30,6 +29,6 @@ jobs:
 
     - name: Run Sign Script
       env:
-       LCSC_TOKEN_LIST: ${{ secrets.LCSC_TOKEN_LIST }}
-       FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
-     run: python main-jifen.py
+        LCSC_TOKEN_LIST: ${{ secrets.LCSC_TOKEN_LIST }}
+        FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+      run: python main-jifen.py
