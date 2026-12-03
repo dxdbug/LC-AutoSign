@@ -24,13 +24,13 @@ jobs:
           echo "✅ 当前时间合规，允许签到"
          fi
          
-         - name: Install Python dependencies
-        run: python -m pip install --upgrade pip requests
+    - name: Install Python dependencies
+      run: python -m pip install --upgrade pip requests
 
-         - name: Run Sign Script
-        env:
-          MILWAUKEETOOL_CLIENT_ID: ${{ secrets.MILWAUKEETOOL_CLIENT_ID }}
-          MILWAUKEETOOL_TOKEN_LIST: ${{ secrets.MILWAUKEETOOL_TOKEN_LIST }}
-          DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
-          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
-        run: python milwaukeetool-sign.py
+    - name: Run Sign Script
+      env:
+      MILWAUKEETOOL_CLIENT_ID: ${{ secrets.MILWAUKEETOOL_CLIENT_ID }}
+      MILWAUKEETOOL_TOKEN_LIST: ${{ secrets.MILWAUKEETOOL_TOKEN_LIST }}
+      DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+      FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+     run: python milwaukeetool-sign.py
