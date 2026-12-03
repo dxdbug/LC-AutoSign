@@ -25,11 +25,11 @@ jobs:
 
         fi
 
-        - name: Install Python dependencies
-        run: python -m pip install --upgrade pip requests
+    - name: Install Python dependencies
+      run: python -m pip install --upgrade pip requests
 
-        - name: Run Sign Script
-        env:
-          LCSC_TOKEN_LIST: ${{ secrets.LCSC_TOKEN_LIST }}
-          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
-        run: python main-jifen.py
+    - name: Run Sign Script
+      env:
+       LCSC_TOKEN_LIST: ${{ secrets.LCSC_TOKEN_LIST }}
+       FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+     run: python main-jifen.py
