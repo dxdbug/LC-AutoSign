@@ -2,7 +2,7 @@ name: LCSC Auto Sign
 
 on:
   schedule:
-     - cron: '0 2,8 * * *'  # UTC时间，对应北京时间 08:00、12:00、15:00
+     - cron: '5 2,8 * * *'  # UTC时间，对应北京时间 10:05、16:05
   workflow_dispatch:
 
 jobs:
