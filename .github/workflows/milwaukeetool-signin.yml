@@ -2,7 +2,7 @@ name: Milwaukeetool Auto Sign
 
 on:
   schedule:
-     - cron: '0 2,8 * * *'  # UTC时间，对应北京时间 10:00、16:00
+     - cron: '*/5 * * * *'  # UTC时间，对应北京时间 10:00、16:00
   workflow_dispatch:
 
 jobs:
